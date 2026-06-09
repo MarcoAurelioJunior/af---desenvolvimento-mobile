@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp"
+    android:background="#EEEEEE">
+
+    <TextView
+        android:id="@+id/txtCidadeItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cidade"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/txtDataItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Data" />
+
+    <TextView
+        android:id="@+id/txtClimaItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Temperatura" />
+
+    <TextView
+        android:id="@+id/txtCondicaoItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Condição" />
+
+    <TextView
+        android:id="@+id/txtLocalizacaoItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Localização" />
+
+    <TextView
+        android:id="@+id/txtObservacaoItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Observação" />
+
+    <TextView
+        android:id="@+id/txtFavoritoItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Favorito" />
+
+</LinearLayout>
